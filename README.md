@@ -6,11 +6,6 @@ Solución en Python para el curso Fundamentos de Programación (código 213022),
 - Calcula la cantidad exacta que falta para alcanzar el stock mínimo.
 - Si el stock actual es igual o superior al mínimo, la cantidad por pedir es cero.
 - Recorre todos los artículos y muestra un reporte de reabastecimiento.
-  
-Cómo ejecutar
-Necesitas Python 3 instalado. 
-En una terminal, ejecuta:
-python problema3_inventario.py
 
 Resultado esperado
 Tres artículos requieren reabastecimiento: Teclado (2 unidades), Monitor (3 unidades) y Audífonos (4 unidades). 
