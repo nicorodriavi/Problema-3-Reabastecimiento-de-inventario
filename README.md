@@ -8,7 +8,8 @@ Solución en Python para el curso Fundamentos de Programación (código 213022),
 - Recorre todos los artículos y muestra un reporte de reabastecimiento.
   
 Cómo ejecutar
-Necesitas Python 3 instalado. En una terminal, ejecuta:
+Necesitas Python 3 instalado. 
+En una terminal, ejecuta:
 python problema3_inventario.py
 
 Resultado esperado
